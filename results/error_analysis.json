@@ -1,0 +1,28 @@
+{
+  "model_dir": "results\\ft_lastblock_infonce_e4\\best",
+  "split": "test",
+  "metrics": {
+    "i2t_R@1": 0.8240000009536743,
+    "i2t_R@5": 0.9610000252723694,
+    "i2t_R@10": 0.9860000014305115,
+    "t2i_R@1": 0.694599986076355,
+    "t2i_R@5": 0.9075999855995178,
+    "t2i_R@10": 0.9538000226020813,
+    "avg_R@1": 0.7592999935150146
+  },
+  "n_images": 1000,
+  "i2t_top1_errors": 176,
+  "error_rate": 0.176,
+  "errors_owner_in_visual_top10": 127,
+  "frac_visual_top10": 0.7216,
+  "errors_word_jaccard_ge_0.1": 165,
+  "frac_word_jaccard_ge_0.1": 0.9375,
+  "errors_word_jaccard_ge_0.3": 54,
+  "frac_word_jaccard_ge_0.3": 0.3068,
+  "errors_word_jaccard_ge_0.5": 8,
+  "frac_word_jaccard_ge_0.5": 0.0455,
+  "errors_both_visual_and_jaccard": 43,
+  "frac_both": 0.2443,
+  "median_owner_visual_rank": 4,
+  "median_word_jaccard": 0.2222
+}

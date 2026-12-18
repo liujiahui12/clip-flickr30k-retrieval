@@ -1,0 +1,12 @@
+# Install PyTorch first (tested with CUDA 12.4):
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+# Then:
+#   pip install -r requirements.txt
+
+transformers==5.27.1
+huggingface_hub==2.8.0
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+scikit-learn==1.10.0
+pillow==13.0.0

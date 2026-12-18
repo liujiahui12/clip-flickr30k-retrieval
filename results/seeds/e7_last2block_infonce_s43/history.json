@@ -1,0 +1,52 @@
+{
+  "history": [
+    {
+      "val_i2t_R@1": 0.8333333134651184,
+      "val_i2t_R@5": 0.9605522751808167,
+      "val_i2t_R@10": 0.9812623262405396,
+      "val_t2i_R@1": 0.6994082927703857,
+      "val_t2i_R@5": 0.9072978496551514,
+      "val_t2i_R@10": 0.9459565877914429,
+      "val_i2t_mAP": 0.7326190229734176,
+      "val_t2i_mAP": 0.7917346412233116,
+      "val_avg_R@1": 0.7663708031177521,
+      "epoch": 1
+    },
+    {
+      "val_i2t_R@1": 0.8392505049705505,
+      "val_i2t_R@5": 0.966469407081604,
+      "val_i2t_R@10": 0.9861932992935181,
+      "val_t2i_R@1": 0.7086784839630127,
+      "val_t2i_R@5": 0.9104536771774292,
+      "val_t2i_R@10": 0.9487179517745972,
+      "val_i2t_mAP": 0.7404701167162777,
+      "val_t2i_mAP": 0.7986260497352353,
+      "val_avg_R@1": 0.7739644944667816,
+      "epoch": 2
+    }
+  ],
+  "config": {
+    "model_dir": "models\\clip-vit-base-patch32",
+    "csv": "data\\flickr_annotations_30k.csv",
+    "image_root": "data\\flickr30k-images",
+    "output_dir": "results\\seeds\\e7_last2block_infonce_s43",
+    "mode": "last2_block",
+    "loss": "infonce",
+    "sigmoid_bias_init": 0.0,
+    "temp": 0.07,
+    "temp_mode": "learnable",
+    "epochs": 2,
+    "batch_size": 64,
+    "grad_accum": 1,
+    "lr": 1e-05,
+    "weight_decay": 0.0,
+    "limit": 0,
+    "val_limit": 0,
+    "num_workers": 0,
+    "seed": 43,
+    "cache_dir": "data\\cache",
+    "no_cache": false,
+    "save_every_epoch": false
+  },
+  "elapsed_sec": 157.06696105003357
+}

@@ -1,0 +1,27 @@
+# Python / environment
+.venv/
+.pipcache/
+tmp/
+__pycache__/
+*.py[cod]
+
+# Local data, models and caches
+data/*
+!data/README.md
+models/
+*.zip
+*.dat
+*.bin
+*.safetensors
+
+# Model checkpoints (large)
+results/**/best/
+results/_memtest_b128/
+figures/*_metrics.json
+
+# OS / editor / Office lock files
+.DS_Store
+Thumbs.db
+~$*
+.idea/
+.vscode/

@@ -1,0 +1,37 @@
+{
+  "best_val": {
+    "val_i2t_R@1": 0.8500986099243164,
+    "val_i2t_R@5": 0.9704142212867737,
+    "val_i2t_R@10": 0.9881656765937805,
+    "val_t2i_R@1": 0.7051281929016113,
+    "val_t2i_R@5": 0.9072978496551514,
+    "val_t2i_R@10": 0.9481262564659119,
+    "val_i2t_mAP": 0.7431748500715559,
+    "val_t2i_mAP": 0.7948114157924167,
+    "val_avg_R@1": 0.7776134014129639,
+    "epoch": 4
+  },
+  "config": {
+    "model_dir": "models\\clip-vit-base-patch32",
+    "csv": "data\\flickr_annotations_30k.csv",
+    "image_root": "data\\flickr30k-images",
+    "output_dir": "results\\ft_lastblock_b128_e4",
+    "mode": "last_block",
+    "loss": "infonce",
+    "sigmoid_bias_init": 0.0,
+    "temp": 0.07,
+    "temp_mode": "learnable",
+    "epochs": 4,
+    "batch_size": 128,
+    "grad_accum": 1,
+    "lr": 1e-05,
+    "weight_decay": 0.0,
+    "limit": 0,
+    "val_limit": 0,
+    "num_workers": 0,
+    "seed": 42,
+    "cache_dir": "data\\cache",
+    "no_cache": false,
+    "save_every_epoch": false
+  }
+}
