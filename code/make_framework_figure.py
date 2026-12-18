@@ -61,7 +61,7 @@ arrow(6.95, 1.46, 6.4, 1.95)
 
 # loss
 box(3.4, 0.25, 3.2, 0.62, "Symmetric InfoNCE loss", "#e5e7eb", fontsize=9.2)
-ax.text(5.0, 0.02, "L = -½[ CE(S, labels) + CE(S$^{T}$, labels) ]", ha="center",
+ax.text(5.0, 0.02, "L = ½[ CE(S, labels) + CE(S$^{T}$, labels) ]", ha="center",
         va="bottom", fontsize=8)
 arrow(5.0, 1.55, 5.0, 0.87)
 
